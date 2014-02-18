@@ -1,6 +1,7 @@
 * [CodeCombat](http://codecombat.com/)
 * [Tabable Required Fields jQuery Plugin](http://aymanrb.github.io/jquery-tabable-required/)
 * [WebAIM.org](http://webaim.org/) 
+* [AutumnLansing.com](http://autumnlansing.com/)
 
 From a blog post on [the redesign of WebAIM.org](http://webaim.org/blog/new-webaim-website/), leading web accessibility experts: 
 
